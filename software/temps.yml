@@ -1,0 +1,12 @@
+name: Temps
+website_url: https://temps.sh/
+description: Deploy applications from Git with managed databases, web analytics, error tracking, logs, traces and uptime monitoring (alternative to Vercel, Sentry, PostHog).
+licenses:
+  - MIT
+  - Apache-2.0
+platforms:
+  - Rust
+  - Docker
+tags:
+  - PaaS
+source_code_url: https://github.com/gotempsh/temps
